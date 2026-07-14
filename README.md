@@ -47,6 +47,7 @@
 
 > Сертификаты Stepik
 
+* [Строительное черчение в nanoCAD СПДС](https://stepik.org/cert/3302465)
 * [Платформа nanoCAD: лёгкий старт](https://stepik.org/cert/3293193)
 * [Markdown синтаксис](https://stepik.org/cert/3275574) 
 * [Основы технологии машиностроения](https://stepik.org/cert/3243270)
@@ -147,6 +148,7 @@ https://mullakaev.github.io/cv/#/
 
 > Сертификаты Stepik
 
+* [Строительное черчение в nanoCAD СПДС](https://stepik.org/cert/3302465) https://stepik.org/cert/3302465
 * [Платформа nanoCAD: лёгкий старт](https://stepik.org/cert/3293193) https://stepik.org/cert/3293193
 * [Markdown синтаксис](https://stepik.org/cert/3275574) https://stepik.org/cert/3275574
 * [Основы технологии машиностроения](https://stepik.org/cert/3243270) https://stepik.org/cert/3243270
