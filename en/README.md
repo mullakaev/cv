@@ -46,6 +46,7 @@ Project 2: [docsify | We make a site from the usual text]
 
 > Stepik Certificates
 
+* [nanoCAD Mechanics](https://stepik.org/cert/3311020)
 * [Construction drawing in nanoCAD SPDS](https://stepik.org/cert/3302465) 
 * [nanoCAD platform: easy start](https://stepik.org/cert/3293193)
 * [Markdown syntax](https://stepik.org/cert/3275574)
@@ -139,6 +140,7 @@ docsify | We make a site from the usual text
 
 > Stepik Certificates
 
+* [nanoCAD Mechanics](https://stepik.org/cert/3311020) https://stepik.org/cert/3311020
 * [Construction drawing in nanoCAD SPDS](https://stepik.org/cert/3302465) https://stepik.org/cert/3302465
 * [nanoCAD platform: easy start](https://stepik.org/cert/3293193)https://stepik.org/cert/3293193
 * [Markdown syntax](https://stepik.org/cert/3275574) https://stepik.org/cert/3275574 
