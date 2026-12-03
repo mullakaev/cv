@@ -47,6 +47,7 @@
 
 > Сертификаты Stepik
 
+* [AutoCAD большой практический курс](https://stepik.org/cert/3399584)
 * [nanoCAD Механика](https://stepik.org/cert/3311020)
 * [Строительное черчение в nanoCAD СПДС](https://stepik.org/cert/3302465)
 * [Платформа nanoCAD: лёгкий старт](https://stepik.org/cert/3293193)
@@ -149,6 +150,7 @@ https://mullakaev.github.io/cv/#/
 
 > Сертификаты Stepik
 
+* [AutoCAD большой практический курс](https://stepik.org/cert/3399584) https://stepik.org/cert/3399584
 * [nanoCAD Механика](https://stepik.org/cert/3311020) https://stepik.org/cert/3311020
 * [Строительное черчение в nanoCAD СПДС](https://stepik.org/cert/3302465) https://stepik.org/cert/3302465
 * [Платформа nanoCAD: лёгкий старт](https://stepik.org/cert/3293193) https://stepik.org/cert/3293193
